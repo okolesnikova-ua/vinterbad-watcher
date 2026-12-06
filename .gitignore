@@ -1,0 +1,6 @@
+bin/
+obj/
+auth.json
+calendar.html
+network.log
+events.json
